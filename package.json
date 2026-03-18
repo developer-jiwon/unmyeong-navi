@@ -1,0 +1,13 @@
+{
+  "name": "unmyeong-navi",
+  "version": "1.0.0",
+  "description": "매일 펼쳐보는 나의 사주 운세",
+  "scripts": {
+    "dev": "npx http-server dist -p 3000",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^2.0.5"
+  },
+  "displayName": "운명나비"
+}
